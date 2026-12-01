@@ -1,0 +1,10 @@
+../Core/Src/macropad.c:18:13:cmd	2
+../Core/Src/macropad.c:19:13:flush	3
+../Core/Src/macropad.c:20:13:pixel	6
+../Core/Src/macropad.c:21:13:line	9
+../Core/Src/macropad.c:22:13:rect	1
+../Core/Src/macropad.c:25:13:text	9
+../Core/Src/macropad.c:26:13:icon	5
+../Core/Src/macropad.c:27:13:show	3
+../Core/Src/macropad.c:28:6:MacroPad_Init	4
+../Core/Src/macropad.c:36:6:MacroPad_Task	19
