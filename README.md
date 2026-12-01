@@ -121,7 +121,23 @@
 │           ├── Inc
 │           │   └── Legacy
 │           └── Src
-└── LAB8
+├── LAB8
+│   ├── Core
+│   │   ├── Inc
+│   │   ├── Src
+│   │   └── Startup
+│   └── Drivers
+│       ├── CMSIS
+│       │   ├── Device
+│       │   │   └── ST
+│       │   │       └── STM32G4xx
+│       │   │           └── Include
+│       │   └── Include
+│       └── STM32G4xx_HAL_Driver
+│           ├── Inc
+│           │   └── Legacy
+│           └── Src
+└── LAB9
     ├── Core
     │   ├── Inc
     │   ├── Src
@@ -138,9 +154,10 @@
             │   └── Legacy
             └── Src
 
-130 directories
+146 directories
 ```
 <!-- TREE_END -->
+
 
 
 
